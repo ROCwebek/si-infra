@@ -51,6 +51,16 @@ docker compose up -d
 
 Den eneste fil, der redigeres direkte på serveren, er `.env`.
 
+## Mail
+
+Backenden sender mails, når en ny bruger skal bekræfte sin e-mail, og når en adgangskode er glemt. Det kræver `MAIL_`-variablerne fra `.env.example` i `.env` på serveren. Uden `MAIL_HOST` skrives mails kun i backendens log, og nye brugere kan ikke logge ind.
+
+Når `.env` er ændret, skal backenden genstartes med de nye værdier:
+
+```bash
+docker compose up -d backend
+```
+
 ## Relaterede repos
 
 - `seenit-web-frontend`: Next.js

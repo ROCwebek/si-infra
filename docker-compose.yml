@@ -37,7 +37,6 @@ services:
       DB_PASSWORD: ${POSTGRES_PASSWORD}
       DB_DATABASE: ${POSTGRES_DB}
       JWT_SECRET: ${JWT_SECRET}
-      CORS_ORIGIN: https://${DOMAIN}
       # Backendens adresse udefra (se Caddyfile) – bruges i bekræftelseslinket i mails
       PUBLIC_URL: https://api.${DOMAIN}
       # Uden MAIL_HOST sendes ingen mails: de skrives kun i backendens log
